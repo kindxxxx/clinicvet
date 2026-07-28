@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vet. Hek. Fatih Güvenç & Kazım Öztürk - İzmir Bornova Veteriner Kliniği. Muayene, Aşı, Cerrahi, Laboratuvar, Hospitalizasyon.">
+    <title>Vet. Hek. Fatih Güvenç & Kazım Öztürk | İzmir Bornova Veteriner Kliniği</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#ecfdf5',
+                            100: '#d1fae5',
+                            400: '#34d399',
+                            500: '#10b981',
+                            600: '#059669',
+                            700: '#047857',
+                            900: '#064e3b',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-brand-500 selection:text-white overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 bg-slate-900/90 backdrop-blur-xl border-b border-slate-800 z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Clinic Logo -->
+                <a href="#" class="flex items-center gap-3">
+                    <div class="w-11 h-11 bg-gradient-to-tr from-brand-600 to-emerald-400 rounded-2xl flex items-center justify-center text-white shadow-lg shadow-brand-500/20">
+                        <i class="fa-solid fa-paw text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="font-extrabold text-lg md:text-xl text-white tracking-tight block leading-tight">Fatih & Kazım Vet</span>
+                        <span class="text-xs text-brand-400 font-medium tracking-wider">Bornova / İzmir</span>
+                    </div>
+                </a>
+
+                <!-- Controls -->
+                <div class="flex items-center gap-3 md:gap-5">
+                    <button id="langToggle" class="bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white font-semibold text-xs md:text-sm px-3.5 py-2 rounded-xl border border-slate-700 transition-all">
+                        EN
+                    </button>
+                    <a href="tel:+905528308351" class="hidden sm:inline-flex items-center gap-2 text-slate-300 hover:text-white text-sm font-semibold px-3 py-2">
+                        <i class="fa-solid fa-phone text-brand-400"></i>
+                        <span>0552 830 83 51</span>
+                    </a>
+                    <a href="#booking" class="bg-brand-600 hover:bg-brand-500 text-white text-sm px-5 py-2.5 rounded-xl font-bold transition-all shadow-lg shadow-brand-600/30" data-i18n="nav.book">
+                        Randevu Al
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-20 pb-20 lg:pt-28 lg:pb-32 overflow-hidden hero-gradient-overlay border-b border-slate-800">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/90 to-slate-950/70 z-10"></div>
+            <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=2000&q=80" alt="Veterinary Clinic" class="w-full h-full object-cover" />
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-20">
+            <div class="max-w-3xl animate-fade-in-up">
+                <!-- Title -->
+                <h1 class="text-3xl sm:text-5xl font-black text-white leading-tight tracking-tight mb-6" data-i18n="hero.title">
+                    Vet. Hek. Fatih Güvenç & Kazım Öztürk
+                </h1>
+
+                <!-- Subtitle -->
+                <p class="text-base sm:text-lg text-slate-300 mb-10 leading-relaxed max-w-2xl" data-i18n="hero.subtitle">
+                    İzmir Bornova'da küçük dostlarınız için muayene, aşı, cerrahi, laboratuvar ve hospitalizasyon hizmetleri.
+                </p>
+
+                <!-- Actions -->
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#booking" class="inline-flex justify-center items-center px-8 py-4 rounded-2xl font-bold text-white bg-brand-600 hover:bg-brand-500 shadow-xl shadow-brand-600/30 transition-all transform hover:-translate-y-0.5">
+                        <i class="fa-regular fa-calendar-check mr-2.5 text-lg"></i> <span data-i18n="hero.bookBtn">Online Randevu</span>
+                    </a>
+                    <a href="https://wa.me/905528308351" target="_blank" class="inline-flex justify-center items-center px-8 py-4 rounded-2xl font-bold text-white bg-slate-800 hover:bg-slate-700 border border-slate-700 transition-all transform hover:-translate-y-0.5">
+                        <i class="fa-brands fa-whatsapp mr-2.5 text-xl text-emerald-400"></i> <span data-i18n="hero.whatsappBtn">WhatsApp İletişim</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-slate-950 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal-on-scroll">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-4" data-i18n="services.title">Klinik Hizmetlerimiz</h2>
+                <p class="text-slate-400 text-base" data-i18n="services.subtitle">İzmir Bornova kliniğimizde sunduğumuz 5 temel veteriner hekimlik hizmeti</p>
+                <div class="w-16 h-1 bg-brand-500 mx-auto rounded-full mt-4"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
+                <!-- 1. Muayene -->
+                <div class="glass-panel-dark rounded-2xl p-6 hover:border-brand-500/50 transition-all group reveal-on-scroll">
+                    <div class="w-14 h-14 bg-brand-500/10 text-brand-400 rounded-xl flex items-center justify-center text-2xl mb-5 group-hover:bg-brand-600 group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-stethoscope"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2" data-i18n="services.exam">Muayene</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed" data-i18n="services.examDesc">Küçük dostlarınız için genel sağlık taraması ve teşhis hizmetleri.</p>
+                </div>
+
+                <!-- 2. Aşı -->
+                <div class="glass-panel-dark rounded-2xl p-6 hover:border-brand-500/50 transition-all group reveal-on-scroll">
+                    <div class="w-14 h-14 bg-brand-500/10 text-brand-400 rounded-xl flex items-center justify-center text-2xl mb-5 group-hover:bg-brand-600 group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-syringe"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2" data-i18n="services.vac">Aşı</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed" data-i18n="services.vacDesc">Düzenli koruyucu aşı takvimi ve parazit uygulamaları.</p>
+                </div>
+
+                <!-- 3. Cerrahi -->
+                <div class="glass-panel-dark rounded-2xl p-6 hover:border-brand-500/50 transition-all group reveal-on-scroll">
+                    <div class="w-14 h-14 bg-brand-500/10 text-brand-400 rounded-xl flex items-center justify-center text-2xl mb-5 group-hover:bg-brand-600 group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-user-doctor"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2" data-i18n="services.surg">Cerrahi</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed" data-i18n="services.surgDesc">Steril ortamda veteriner cerrahi operasyonları.</p>
+                </div>
+
+                <!-- 4. Laboratuvar -->
+                <div class="glass-panel-dark rounded-2xl p-6 hover:border-brand-500/50 transition-all group reveal-on-scroll">
+                    <div class="w-14 h-14 bg-brand-500/10 text-brand-400 rounded-xl flex items-center justify-center text-2xl mb-5 group-hover:bg-brand-600 group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-microscope"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2" data-i18n="services.lab">Laboratuvar</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed" data-i18n="services.labDesc">Biyokimya ve tahlil tetkik hizmetleri.</p>
+                </div>
+
+                <!-- 5. Hospitalizasyon -->
+                <div class="glass-panel-dark rounded-2xl p-6 hover:border-brand-500/50 transition-all group reveal-on-scroll">
+                    <div class="w-14 h-14 bg-brand-500/10 text-brand-400 rounded-xl flex items-center justify-center text-2xl mb-5 group-hover:bg-brand-600 group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-bed-pulse"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2" data-i18n="services.hosp">Hospitalizasyon</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed" data-i18n="services.hospDesc">Gözlem ve yatarak tedavi hizmeti.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section (Factual Clinic Veterinarians) -->
+    <section class="py-16 bg-slate-900 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12 reveal-on-scroll">
+                <h2 class="text-3xl font-extrabold text-white mb-2" data-i18n="team.title">Veteriner Hekimlerimiz</h2>
+                <div class="w-16 h-1 bg-brand-500 mx-auto rounded-full mt-3"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-2xl mx-auto">
+                <div class="glass-panel-dark rounded-2xl p-6 text-center border border-slate-800 reveal-on-scroll">
+                    <div class="w-20 h-20 bg-brand-600/20 text-brand-400 rounded-full flex items-center justify-center text-3xl mx-auto mb-4 border border-brand-500/30">
+                        <i class="fa-solid fa-user-nurse"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white" data-i18n="team.doc1">Vet. Hek. Fatih Güvenç</h3>
+                </div>
+
+                <div class="glass-panel-dark rounded-2xl p-6 text-center border border-slate-800 reveal-on-scroll">
+                    <div class="w-20 h-20 bg-brand-600/20 text-brand-400 rounded-full flex items-center justify-center text-3xl mx-auto mb-4 border border-brand-500/30">
+                        <i class="fa-solid fa-user-nurse"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white" data-i18n="team.doc2">Vet. Hek. Kazım Öztürk</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="py-20 bg-slate-950 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto bg-slate-900 border border-slate-800 rounded-3xl p-6 sm:p-10 shadow-2xl">
+                
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl font-extrabold text-white mb-2" data-i18n="booking.title">Online Randevu</h2>
+                    <p class="text-slate-400 text-sm" data-i18n="booking.desc">Formu doldurarak randevu talebinizi kliniğimize iletebilirsiniz.</p>
+                </div>
+
+                <form id="bookingForm" class="space-y-6">
+                    <!-- Owner Name & Pet Info -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2" data-i18n="booking.owner">Sahip Adı Soyadı</label>
+                            <input type="text" id="ownerName" required placeholder="Sahip Adı Soyadı" class="w-full px-4 py-3.5 rounded-xl bg-slate-950 border border-slate-800 text-white placeholder-slate-500 focus:outline-none focus:border-brand-500 transition-all text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2" data-i18n="booking.petName">Evcil Hayvan Bilgisi</label>
+                            <input type="text" id="petName" required placeholder="Kedi / Köpek / Adı" class="w-full px-4 py-3.5 rounded-xl bg-slate-950 border border-slate-800 text-white placeholder-slate-500 focus:outline-none focus:border-brand-500 transition-all text-sm">
+                        </div>
+                    </div>
+
+                    <!-- Service Selector & Date -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2" data-i18n="booking.service">Hizmet Türü</label>
+                            <select id="serviceType" required class="w-full px-4 py-3.5 rounded-xl bg-slate-950 border border-slate-800 text-white focus:outline-none focus:border-brand-500 transition-all text-sm">
+                                <option value="Muayene">Muayene</option>
+                                <option value="Aşı">Aşı</option>
+                                <option value="Cerrahi">Cerrahi</option>
+                                <option value="Laboratuvar">Laboratuvar</option>
+                                <option value="Hospitalizasyon">Hospitalizasyon</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2" data-i18n="booking.date">Tarih</label>
+                            <input type="date" id="bookingDate" required class="w-full px-4 py-3.5 rounded-xl bg-slate-950 border border-slate-800 text-white focus:outline-none focus:border-brand-500 transition-all text-sm">
+                        </div>
+                    </div>
+
+                    <!-- Time Slot Pills -->
+                    <div>
+                        <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-3" data-i18n="booking.timeSlot">Saat Dilimi</label>
+                        <div class="flex flex-wrap gap-2">
+                            <button type="button" class="time-pill-btn py-2 px-3.5 rounded-lg border border-slate-800 bg-slate-950 text-slate-300 text-xs font-medium transition-all" data-time="09:00">09:00</button>
+                            <button type="button" class="time-pill-btn active py-2 px-3.5 rounded-lg border border-slate-800 bg-slate-950 text-slate-300 text-xs font-medium transition-all" data-time="10:00">10:00</button>
+                            <button type="button" class="time-pill-btn py-2 px-3.5 rounded-lg border border-slate-800 bg-slate-950 text-slate-300 text-xs font-medium transition-all" data-time="11:30">11:30</button>
+                            <button type="button" class="time-pill-btn py-2 px-3.5 rounded-lg border border-slate-800 bg-slate-950 text-slate-300 text-xs font-medium transition-all" data-time="14:00">14:00</button>
+                            <button type="button" class="time-pill-btn py-2 px-3.5 rounded-lg border border-slate-800 bg-slate-950 text-slate-300 text-xs font-medium transition-all" data-time="15:30">15:30</button>
+                            <button type="button" class="time-pill-btn py-2 px-3.5 rounded-lg border border-slate-800 bg-slate-950 text-slate-300 text-xs font-medium transition-all" data-time="17:00">17:00</button>
+                        </div>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="w-full bg-brand-600 hover:bg-brand-500 text-white font-bold py-4 rounded-xl transition-all shadow-lg shadow-brand-600/30 flex items-center justify-center gap-2 text-base">
+                        <span data-i18n="booking.submit">Randevu Talebi Gönder</span> <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map Section -->
+    <section id="contact" class="py-20 bg-slate-900 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- Contact Info -->
+                <div class="space-y-8 reveal-on-scroll">
+                    <div>
+                        <h2 class="text-3xl font-extrabold text-white mb-2" data-i18n="contact.title">İletişim & Konum</h2>
+                    </div>
+
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-emerald-500/10 text-emerald-400 rounded-xl flex items-center justify-center flex-shrink-0 text-xl border border-emerald-500/20">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white text-lg" data-i18n="contact.addressTitle">Adres</h4>
+                                <p class="text-slate-300 text-sm mt-1" data-i18n="contact.addressVal">Kazımdirik Mahallesi 186. sokak No: 11/A Bornova, İzmir, Turkey 35100</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-emerald-500/10 text-emerald-400 rounded-xl flex items-center justify-center flex-shrink-0 text-xl border border-emerald-500/20">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white text-lg" data-i18n="contact.phoneTitle">Telefon / WhatsApp</h4>
+                                <p class="text-slate-300 text-sm mt-1">+90 552 830 83 51</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-2">
+                        <a href="https://wa.me/905528308351" target="_blank" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm transition-all shadow-lg shadow-emerald-600/30">
+                            <i class="fa-brands fa-whatsapp text-lg"></i> <span>WhatsApp'tan İletişime Geç</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Google Maps Embed -->
+                <div class="w-full h-80 bg-slate-950 rounded-2xl overflow-hidden border border-slate-800 shadow-xl reveal-on-scroll">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3124.9666736449174!2d27.21415!3d38.44265!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzjCsDI2JzMzLjUiTiAyN8KwMTInNTAuOSJF!5e0!3m2!1str!2str!4v1620000000000!5m2!1str!2str" 
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" class="grayscale opacity-90 hover:grayscale-0 transition-all duration-500"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-10 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="w-10 h-10 bg-brand-600/20 text-brand-400 rounded-xl flex items-center justify-center text-xl mx-auto mb-4 border border-brand-500/20">
+                <i class="fa-solid fa-paw"></i>
+            </div>
+            <h3 class="text-white text-lg font-bold mb-2">Vet. Hek. Fatih Güvenç & Kazım Öztürk</h3>
+            <p class="text-xs text-slate-500 mb-6">Bornova, İzmir</p>
+            <p class="text-xs text-slate-500">© <span id="year"></span> Vet. Hek. Fatih Güvenç & Kazım Öztürk. <span data-i18n="footer.copy">Tüm Hakları Saklıdır.</span></p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Action Button -->
+    <a href="https://wa.me/905528308351" target="_blank" class="fixed bottom-6 right-6 w-14 h-14 bg-emerald-500 hover:bg-emerald-400 text-white rounded-full flex items-center justify-center text-3xl shadow-2xl z-50 transition-transform transform hover:scale-110">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-6 left-1/2 transform -translate-x-1/2 bg-slate-900 text-white px-6 py-3.5 rounded-2xl border border-slate-800 shadow-2xl opacity-0 translate-y-10 transition-all duration-300 z-50 flex items-center gap-3">
+        <i class="fa-solid fa-circle-check text-emerald-400 text-xl"></i>
+        <span id="toastMsg" class="font-medium text-xs sm:text-sm"></span>
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/app.js"></script>
+    <script src="assets/js/booking.js"></script>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
